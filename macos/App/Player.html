@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta name="referrer" content="strict-origin"><style>html,body,#player{width:100%;height:100%;margin:0;background:#081316;border:0;color:#8cf1db;font:17px system-ui}p{padding:1em}</style></head>
+<body><div id="player"><p>Conectando con YouTube…</p></div><script>
+let player,ready=false,status='Esperando a YouTube',playing=false;
+function onYouTubeIframeAPIReady(){
+ player=new YT.Player('player',{videoId:'M7lc1UVf-VE',playerVars:{playsinline:1},events:{
+ onReady(){ready=true;status='Vídeo preparado'},
+ onStateChange(e){playing=e.data===1;status=({'-1':'Vídeo preparado',0:'Finalizado',1:'Reproduciendo',2:'En pausa',3:'Cargando vídeo',5:'Vídeo preparado'})[e.data]||'Esperando'},
+ onAutoplayBlocked(){status='Pulsa reproducir una vez en el Mac'},
+ onError(e){playing=false;status='YouTube · error '+e.data+' · carga otro vídeo'}
+ }})
+}
+function transport(action){
+ if(!ready)throw Error('Reproductor no disponible');
+ if(action==='play')player.playVideo();
+ if(action==='pause')player.pauseVideo();
+ if(action==='forward'||action==='back')player.seekTo(Math.max(0,player.getCurrentTime()+(action==='forward'?10:-10)),true);
+}
+function snapshot(){
+ return JSON.stringify({date:0,ready,playing,status,title:ready?player.getVideoData()?.title||'':'',position:ready?player.getCurrentTime()||0:0,duration:ready?player.getDuration()||0:0})
+}
+setTimeout(()=>{if(!ready)status='YouTube no responde · revisa la conexión del Mac'},15000);
+</script><script src="https://www.youtube.com/iframe_api"></script></body></html>

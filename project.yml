@@ -1,0 +1,57 @@
+name: TaoControl
+targets:
+  TaoControl:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [iphone/App, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: cl.taoista.taocontrol.poc
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        DEVELOPMENT_TEAM: 5C3J728TZ7
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: TAO Control
+        TARGETED_DEVICE_FAMILY: 1
+        MARKETING_VERSION: 0.1
+        CURRENT_PROJECT_VERSION: 1
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+  TaoHost:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: macos/App
+        excludes: [BrowserTabs.js]
+      - path: macos/App/BrowserTabs.js
+        buildPhase: resources
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: cl.taoista.taocontrol.host
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: 0.2
+        CURRENT_PROJECT_VERSION: 2
+        INFOPLIST_KEY_NSAppleEventsUsageDescription: Detecta y controla tus vídeos de YouTube en Chrome y Safari.
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_IDENTITY: "-"
+  TaoControlUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [iphone/UITests]
+    dependencies:
+      - target: TaoControl
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: cl.taoista.taocontrol.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: TaoControl
+schemes:
+  TaoControl:
+    build:
+      targets:
+        TaoControl: all
+    test:
+      targets: [TaoControlUITests]

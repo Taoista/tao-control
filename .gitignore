@@ -1,0 +1,14 @@
+.DS_Store
+.gradle/
+**/build/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+__pycache__/
+local.properties
+*.jks
+*.keystore
+*.p12
+.kotlin/
+.idea/

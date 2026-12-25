@@ -1,0 +1,605 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		223E6F7FC0CE661AE7D50C5C /* Player.html in Resources */ = {isa = PBXBuildFile; fileRef = 4A590BCAAC8C4A4948CD0E47 /* Player.html */; };
+		26C96D4707B390D2EF673076 /* Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D07BB2D413FE67ACF9BC5E22 /* Protocol.swift */; };
+		274B70DED8B5BF26D4DF1B37 /* DirectFader.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFEF5B5AA91A3B251E89D98F /* DirectFader.swift */; };
+		28E76C67CCFEA7844CB1C54B /* AndroidBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 493F9B9F2C98B2E4AC6928CA /* AndroidBridge.swift */; };
+		2B2DF5522DEA2446387DD133 /* SidePages.swift in Sources */ = {isa = PBXBuildFile; fileRef = E530E001149053F0B1164BA3 /* SidePages.swift */; };
+		3AF4076EF7A77E83D4FA91C7 /* PlaybackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C7DE3793220A93616B19773 /* PlaybackTests.swift */; };
+		3DBE20E8CF9A28A1CEA9BDFF /* BrowserRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35CD371701DD59FDB82CE1B1 /* BrowserRemote.swift */; };
+		3FFD8587EFA897729F703979 /* DirectFader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1916CE8F4360607EBD8C7E24 /* DirectFader.swift */; };
+		409FBF01823E45B6043658DC /* Protocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = D07BB2D413FE67ACF9BC5E22 /* Protocol.swift */; };
+		4C56948894148BA462C9917A /* DeckEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFDC71DEC91D9CF3C68FE684 /* DeckEditor.swift */; };
+		4E088788E13B1B90C6BDA77F /* BrandAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 280B3E124FE4F6BB44CC7350 /* BrandAssets.xcassets */; };
+		6778B5170FA6551988F95FF5 /* ClockStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 153BE381F568D4FA6B83C39E /* ClockStyle.swift */; };
+		725C4A097C17F03F4CDA017A /* BrowserTabs.js in Resources */ = {isa = PBXBuildFile; fileRef = 49B5A45792E8B7B563211BAF /* BrowserTabs.js */; };
+		8113386623962FFF1B5F0028 /* DeviceSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFFBFA5D3E2F08339CAB4F1E /* DeviceSetup.swift */; };
+		86D21C1DE33CC34256D4AA56 /* ApplicationIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5FDDB6A759FB940153F471E /* ApplicationIcon.swift */; };
+		92D3ECB08AFD6B223BBCE2DD /* ClockStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 153BE381F568D4FA6B83C39E /* ClockStyle.swift */; };
+		9A09DEECFF407325CFBA60F7 /* TaoHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E830F9F18C664DC7209C1D /* TaoHost.swift */; };
+		AAC2E3D061AFD061AF1CE3C9 /* ClockFaces.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B8A4255550BD180F502D9E5 /* ClockFaces.swift */; };
+		ADE28CF6061CDF4CD55DDA3B /* DeckTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0B03ED8C76BCE3FDE87058 /* DeckTheme.swift */; };
+		B89C709FAA0EACEC1AD25672 /* ApplicationPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE7C46266657356FC1F8BB3 /* ApplicationPicker.swift */; };
+		C2CD0C907C332F6159139F80 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F1080DB365A67DF56370C23 /* Deck.swift */; };
+		CD5B5888785DDCBEE30ABD42 /* TaoControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = C19AE341E01489E066BDD5D4 /* TaoControl.swift */; };
+		D2847844BF100DC7A7169AF8 /* VolumeFader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1040F3B7865ABE2950212B0F /* VolumeFader.swift */; };
+		DD5CF0A1308A6247DC3626DE /* DeckTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0B03ED8C76BCE3FDE87058 /* DeckTheme.swift */; };
+		F123D095C3C6910D7A98D45C /* OutputVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3A943533329B3F8EDC9123 /* OutputVolume.swift */; };
+		F415BDE7862F569DDEDEA6E9 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F1080DB365A67DF56370C23 /* Deck.swift */; };
+		F6C1734C9F9ECABA6BA8E150 /* Brand.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 072E5A924CFF5B46C27ADF32 /* Brand.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6F78F8E3DC93763752E9AF16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1CC2421BF911F1C0C0CAAF30 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 49B3957F04C30D857FEDBC42;
+			remoteInfo = TaoControl;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		072E5A924CFF5B46C27ADF32 /* Brand.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Brand.xcassets; sourceTree = "<group>"; };
+		0C7DE3793220A93616B19773 /* PlaybackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackTests.swift; sourceTree = "<group>"; };
+		1040F3B7865ABE2950212B0F /* VolumeFader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumeFader.swift; sourceTree = "<group>"; };
+		153BE381F568D4FA6B83C39E /* ClockStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockStyle.swift; sourceTree = "<group>"; };
+		1916CE8F4360607EBD8C7E24 /* DirectFader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectFader.swift; sourceTree = "<group>"; };
+		1F1080DB365A67DF56370C23 /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		280B3E124FE4F6BB44CC7350 /* BrandAssets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = BrandAssets.xcassets; sourceTree = "<group>"; };
+		2EE7C46266657356FC1F8BB3 /* ApplicationPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationPicker.swift; sourceTree = "<group>"; };
+		301FE25643FC961DB6DB0A5D /* TaoControl.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TaoControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		34A1EB44EE0D3332DA4E3AB2 /* TaoControlUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TaoControlUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		35CD371701DD59FDB82CE1B1 /* BrowserRemote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserRemote.swift; sourceTree = "<group>"; };
+		3B8A4255550BD180F502D9E5 /* ClockFaces.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockFaces.swift; sourceTree = "<group>"; };
+		493F9B9F2C98B2E4AC6928CA /* AndroidBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidBridge.swift; sourceTree = "<group>"; };
+		49B5A45792E8B7B563211BAF /* BrowserTabs.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = BrowserTabs.js; sourceTree = "<group>"; };
+		4A590BCAAC8C4A4948CD0E47 /* Player.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = Player.html; sourceTree = "<group>"; };
+		51E830F9F18C664DC7209C1D /* TaoHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaoHost.swift; sourceTree = "<group>"; };
+		5E0B03ED8C76BCE3FDE87058 /* DeckTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckTheme.swift; sourceTree = "<group>"; };
+		790271B4541559DA87B0A257 /* TaoHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TaoHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F3A943533329B3F8EDC9123 /* OutputVolume.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputVolume.swift; sourceTree = "<group>"; };
+		AFEF5B5AA91A3B251E89D98F /* DirectFader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectFader.swift; sourceTree = "<group>"; };
+		AFFBFA5D3E2F08339CAB4F1E /* DeviceSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSetup.swift; sourceTree = "<group>"; };
+		C19AE341E01489E066BDD5D4 /* TaoControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaoControl.swift; sourceTree = "<group>"; };
+		D07BB2D413FE67ACF9BC5E22 /* Protocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocol.swift; sourceTree = "<group>"; };
+		E530E001149053F0B1164BA3 /* SidePages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidePages.swift; sourceTree = "<group>"; };
+		E5FDDB6A759FB940153F471E /* ApplicationIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationIcon.swift; sourceTree = "<group>"; };
+		FFDC71DEC91D9CF3C68FE684 /* DeckEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckEditor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		12AF7F0730E34BFE6E536F22 = {
+			isa = PBXGroup;
+			children = (
+				73853CBE8803F17173721AB4 /* App */,
+				9B50137BE3F610F24046767C /* App */,
+				5401C84135D263FF36E443E4 /* Shared */,
+				4BB3BB3DF315771E0BBDB917 /* UITests */,
+				1CA41C680B4A26269F5ADB44 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1CA41C680B4A26269F5ADB44 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				301FE25643FC961DB6DB0A5D /* TaoControl.app */,
+				34A1EB44EE0D3332DA4E3AB2 /* TaoControlUITests.xctest */,
+				790271B4541559DA87B0A257 /* TaoHost.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4BB3BB3DF315771E0BBDB917 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				0C7DE3793220A93616B19773 /* PlaybackTests.swift */,
+			);
+			name = UITests;
+			path = iphone/UITests;
+			sourceTree = "<group>";
+		};
+		5401C84135D263FF36E443E4 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				153BE381F568D4FA6B83C39E /* ClockStyle.swift */,
+				1F1080DB365A67DF56370C23 /* Deck.swift */,
+				5E0B03ED8C76BCE3FDE87058 /* DeckTheme.swift */,
+				D07BB2D413FE67ACF9BC5E22 /* Protocol.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		73853CBE8803F17173721AB4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				280B3E124FE4F6BB44CC7350 /* BrandAssets.xcassets */,
+				3B8A4255550BD180F502D9E5 /* ClockFaces.swift */,
+				1916CE8F4360607EBD8C7E24 /* DirectFader.swift */,
+				E530E001149053F0B1164BA3 /* SidePages.swift */,
+				C19AE341E01489E066BDD5D4 /* TaoControl.swift */,
+				1040F3B7865ABE2950212B0F /* VolumeFader.swift */,
+			);
+			name = App;
+			path = iphone/App;
+			sourceTree = "<group>";
+		};
+		9B50137BE3F610F24046767C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				493F9B9F2C98B2E4AC6928CA /* AndroidBridge.swift */,
+				E5FDDB6A759FB940153F471E /* ApplicationIcon.swift */,
+				2EE7C46266657356FC1F8BB3 /* ApplicationPicker.swift */,
+				072E5A924CFF5B46C27ADF32 /* Brand.xcassets */,
+				35CD371701DD59FDB82CE1B1 /* BrowserRemote.swift */,
+				49B5A45792E8B7B563211BAF /* BrowserTabs.js */,
+				FFDC71DEC91D9CF3C68FE684 /* DeckEditor.swift */,
+				AFFBFA5D3E2F08339CAB4F1E /* DeviceSetup.swift */,
+				AFEF5B5AA91A3B251E89D98F /* DirectFader.swift */,
+				8F3A943533329B3F8EDC9123 /* OutputVolume.swift */,
+				4A590BCAAC8C4A4948CD0E47 /* Player.html */,
+				51E830F9F18C664DC7209C1D /* TaoHost.swift */,
+			);
+			name = App;
+			path = macos/App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		213B463BEDA24B35474F0EA1 /* TaoControlUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 099698DB81CB0581FBDB154B /* Build configuration list for PBXNativeTarget "TaoControlUITests" */;
+			buildPhases = (
+				79E05400DFD900E731EADFC6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				15B1F805D6D701C7EE35E400 /* PBXTargetDependency */,
+			);
+			name = TaoControlUITests;
+			packageProductDependencies = (
+			);
+			productName = TaoControlUITests;
+			productReference = 34A1EB44EE0D3332DA4E3AB2 /* TaoControlUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		49B3957F04C30D857FEDBC42 /* TaoControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0321108AB8009A148C9811E0 /* Build configuration list for PBXNativeTarget "TaoControl" */;
+			buildPhases = (
+				22688477457B17910917ABD7 /* Sources */,
+				6A136E643BE8D6064E285D8E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TaoControl;
+			packageProductDependencies = (
+			);
+			productName = TaoControl;
+			productReference = 301FE25643FC961DB6DB0A5D /* TaoControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CE7CAA4198DA8096C99A5DF7 /* TaoHost */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F13EB049E9D661C02FF4FBF4 /* Build configuration list for PBXNativeTarget "TaoHost" */;
+			buildPhases = (
+				CF5242FA66E83ADA3A8F72A3 /* Sources */,
+				7D5B9C10FD48BD9113B7581B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TaoHost;
+			packageProductDependencies = (
+			);
+			productName = TaoHost;
+			productReference = 790271B4541559DA87B0A257 /* TaoHost.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1CC2421BF911F1C0C0CAAF30 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					213B463BEDA24B35474F0EA1 = {
+						TestTargetID = 49B3957F04C30D857FEDBC42;
+					};
+					49B3957F04C30D857FEDBC42 = {
+						DevelopmentTeam = 5C3J728TZ7;
+					};
+				};
+			};
+			buildConfigurationList = EB81ED6A78ECA2774902E3CE /* Build configuration list for PBXProject "TaoControl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 12AF7F0730E34BFE6E536F22;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1CA41C680B4A26269F5ADB44 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				49B3957F04C30D857FEDBC42 /* TaoControl */,
+				CE7CAA4198DA8096C99A5DF7 /* TaoHost */,
+				213B463BEDA24B35474F0EA1 /* TaoControlUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A136E643BE8D6064E285D8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E088788E13B1B90C6BDA77F /* BrandAssets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D5B9C10FD48BD9113B7581B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6C1734C9F9ECABA6BA8E150 /* Brand.xcassets in Resources */,
+				725C4A097C17F03F4CDA017A /* BrowserTabs.js in Resources */,
+				223E6F7FC0CE661AE7D50C5C /* Player.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		22688477457B17910917ABD7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAC2E3D061AFD061AF1CE3C9 /* ClockFaces.swift in Sources */,
+				92D3ECB08AFD6B223BBCE2DD /* ClockStyle.swift in Sources */,
+				C2CD0C907C332F6159139F80 /* Deck.swift in Sources */,
+				DD5CF0A1308A6247DC3626DE /* DeckTheme.swift in Sources */,
+				3FFD8587EFA897729F703979 /* DirectFader.swift in Sources */,
+				409FBF01823E45B6043658DC /* Protocol.swift in Sources */,
+				2B2DF5522DEA2446387DD133 /* SidePages.swift in Sources */,
+				CD5B5888785DDCBEE30ABD42 /* TaoControl.swift in Sources */,
+				D2847844BF100DC7A7169AF8 /* VolumeFader.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		79E05400DFD900E731EADFC6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3AF4076EF7A77E83D4FA91C7 /* PlaybackTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF5242FA66E83ADA3A8F72A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28E76C67CCFEA7844CB1C54B /* AndroidBridge.swift in Sources */,
+				86D21C1DE33CC34256D4AA56 /* ApplicationIcon.swift in Sources */,
+				B89C709FAA0EACEC1AD25672 /* ApplicationPicker.swift in Sources */,
+				3DBE20E8CF9A28A1CEA9BDFF /* BrowserRemote.swift in Sources */,
+				6778B5170FA6551988F95FF5 /* ClockStyle.swift in Sources */,
+				F415BDE7862F569DDEDEA6E9 /* Deck.swift in Sources */,
+				4C56948894148BA462C9917A /* DeckEditor.swift in Sources */,
+				ADE28CF6061CDF4CD55DDA3B /* DeckTheme.swift in Sources */,
+				8113386623962FFF1B5F0028 /* DeviceSetup.swift in Sources */,
+				274B70DED8B5BF26D4DF1B37 /* DirectFader.swift in Sources */,
+				F123D095C3C6910D7A98D45C /* OutputVolume.swift in Sources */,
+				26C96D4707B390D2EF673076 /* Protocol.swift in Sources */,
+				9A09DEECFF407325CFBA60F7 /* TaoHost.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		15B1F805D6D701C7EE35E400 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 49B3957F04C30D857FEDBC42 /* TaoControl */;
+			targetProxy = 6F78F8E3DC93763752E9AF16 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		18975C940DB833734F459D89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cl.taoista.taocontrol.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TaoControl;
+			};
+			name = Release;
+		};
+		2FDC8D4D2EF7ACD22A0E0C17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5C3J728TZ7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "TAO Control";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = cl.taoista.taocontrol.poc;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4DC029FE8EF5D12DE08D8D38 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Detecta y controla tus vídeos de YouTube en Chrome y Safari.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2;
+				PRODUCT_BUNDLE_IDENTIFIER = cl.taoista.taocontrol.host;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		7404C323F43DC3E73FB69F99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5C3J728TZ7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "TAO Control";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = cl.taoista.taocontrol.poc;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8F43B778F50578D57FA4EB2B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AC9DE2862671E678C4B06FE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B8E3F19A9EC00B17C166D6D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cl.taoista.taocontrol.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TaoControl;
+			};
+			name = Debug;
+		};
+		E6FF2F0E654EF2650D127093 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Detecta y controla tus vídeos de YouTube en Chrome y Safari.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2;
+				PRODUCT_BUNDLE_IDENTIFIER = cl.taoista.taocontrol.host;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0321108AB8009A148C9811E0 /* Build configuration list for PBXNativeTarget "TaoControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2FDC8D4D2EF7ACD22A0E0C17 /* Debug */,
+				7404C323F43DC3E73FB69F99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		099698DB81CB0581FBDB154B /* Build configuration list for PBXNativeTarget "TaoControlUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8E3F19A9EC00B17C166D6D6 /* Debug */,
+				18975C940DB833734F459D89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EB81ED6A78ECA2774902E3CE /* Build configuration list for PBXProject "TaoControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC9DE2862671E678C4B06FE9 /* Debug */,
+				8F43B778F50578D57FA4EB2B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F13EB049E9D661C02FF4FBF4 /* Build configuration list for PBXNativeTarget "TaoHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC029FE8EF5D12DE08D8D38 /* Debug */,
+				E6FF2F0E654EF2650D127093 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1CC2421BF911F1C0C0CAAF30 /* Project object */;
+}
